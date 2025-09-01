@@ -1,0 +1,14 @@
+C:\Users\429410624\Documents\desafio-0109\bin\Debug\net8.0\desafio-0109.exe
+C:\Users\429410624\Documents\desafio-0109\bin\Debug\net8.0\desafio-0109.deps.json
+C:\Users\429410624\Documents\desafio-0109\bin\Debug\net8.0\desafio-0109.runtimeconfig.json
+C:\Users\429410624\Documents\desafio-0109\bin\Debug\net8.0\desafio-0109.dll
+C:\Users\429410624\Documents\desafio-0109\bin\Debug\net8.0\desafio-0109.pdb
+C:\Users\429410624\Documents\desafio-0109\obj\Debug\net8.0\desafio-0109.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\429410624\Documents\desafio-0109\obj\Debug\net8.0\desafio-0109.AssemblyInfoInputs.cache
+C:\Users\429410624\Documents\desafio-0109\obj\Debug\net8.0\desafio-0109.AssemblyInfo.cs
+C:\Users\429410624\Documents\desafio-0109\obj\Debug\net8.0\desafio-0109.csproj.CoreCompileInputs.cache
+C:\Users\429410624\Documents\desafio-0109\obj\Debug\net8.0\desafio-0109.dll
+C:\Users\429410624\Documents\desafio-0109\obj\Debug\net8.0\refint\desafio-0109.dll
+C:\Users\429410624\Documents\desafio-0109\obj\Debug\net8.0\desafio-0109.pdb
+C:\Users\429410624\Documents\desafio-0109\obj\Debug\net8.0\desafio-0109.genruntimeconfig.cache
+C:\Users\429410624\Documents\desafio-0109\obj\Debug\net8.0\ref\desafio-0109.dll
